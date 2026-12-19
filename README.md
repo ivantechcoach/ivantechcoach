@@ -24,6 +24,9 @@ Trilingual (ES/CA/EN) professional platform built with Next.js 16, React 19, Typ
 100% client-side web app to convert, resize and optimize images (JPEG, PNG, WebP, AVIF) with HTML5 Canvas and JSZip — files never leave the browser. Batch processing, drag & drop and unit tests.
 - [Live demo](https://image-converter-alpha-jade.vercel.app)
 
+### [IT Support Toolkit](https://github.com/ivantechcoach/it-support-toolkit)
+Read-only PowerShell and Bash diagnostic scripts for Level 1–2 support on Windows, Linux and macOS: system health and network diagnostics (IP, gateway, DNS, HTTPS) with ticket-ready reports, a documented triage runbook, and GitHub Actions CI.
+
 ## Background & credentials
 
 - Senior IT Support Consultant and Level 2 IT Support Specialist roles since 2023; previously 20+ years supporting SMEs and individual clients
