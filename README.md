@@ -1,4 +1,4 @@
-# Jaime Iván Rodríguez Morales — Ivan Tech Coach
+# Jaime Ivan Rodríguez Morales — Ivan Tech Coach
 
 **IT Support Specialist (N1–N2)** with 20+ years of experience in technical support, IT infrastructure, networking and cybersecurity — now also building modern web applications with **TypeScript, Next.js and React**, with a focus on accessibility, testing, security and practical AI automation.
 
